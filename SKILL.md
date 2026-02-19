@@ -4,7 +4,7 @@ description: Evaluate beliefs, opinions, and knowledge claims for adequacy—det
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.3341
+  version: 1.0.3342
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - adequate-idea-audit
